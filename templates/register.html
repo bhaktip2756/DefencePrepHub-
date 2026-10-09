@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lakshya | Register</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body class="register-body">
+<div class="stars">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<div class="login-container">
+
+    <div class="login-box">
+
+        <h1>🇮🇳 LAKSHYA</h1>
+        <h2>Create Your Account</h2>
+        <p>Begin your journey towards serving the nation.</p>
+
+        <form action="/dashboard" method="GET">
+
+            <input type="text"
+                   placeholder="👤 Full Name"
+                   required>
+
+            <input type="email"
+                   placeholder="📧 Email Address"
+                   required>
+
+            <input type="password"
+                   placeholder="🔒 Create Password"
+                   required>
+
+            <input type="password"
+                   placeholder="🔒 Confirm Password"
+                   required>
+
+            <select required>
+                <option value="">Select Your Goal</option>
+                <option>NDA</option>
+                <option>CDS</option>
+                <option>AFCAT</option>
+                <option>CAPF</option>
+            </select>
+
+            <button type="submit">
+                CREATE ACCOUNT
+            </button>
+
+        </form>
+
+        <p>
+            Already have an account?
+            <a href="/login">Login Here</a>
+        </p>
+
+ 67 </div>
+68 </div>
+
+69 <div class="stars">
+70     <span></span>
+71     <span></span>
+72     <span></span>
+73     <span></span>
+74     <span></span>
+75     <span></span>
+76     <span></span>
+77     <span></span>
+78 </div>
+
+79 <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+81 </body>
+82 </html>

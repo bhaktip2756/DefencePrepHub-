@@ -1,0 +1,278 @@
+/* DefencePrepHub Tactical Military Theme Styles */
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+:root {
+  --primary-olive: #2b3a25;
+  --primary-olive-dark: #1a2416;
+  --primary-olive-light: #3d5234;
+  --camo-green: #4b633e;
+  --tactical-gold: #e5a93b;
+  --tactical-gold-hover: #c98e27;
+  --navy-blue: #0f1c3f;
+  --airforce-blue: #1e3a5f;
+  --maroon-para: #6e1c24;
+  --dark-bg: #0d1117;
+  --card-bg: #161b22;
+  --card-border: #30363d;
+  --text-main: #f0f6fc;
+  --text-muted: #8b949e;
+  --accent-green: #238636;
+  --accent-red: #da3633;
+  --badge-glow: rgba(229, 169, 59, 0.25);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: var(--dark-bg);
+  color: var(--text-main);
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-image: 
+    radial-gradient(circle at 10% 20%, rgba(43, 58, 37, 0.25) 0%, transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(15, 28, 63, 0.25) 0%, transparent 40%),
+    linear-gradient(rgba(13, 17, 23, 0.94), rgba(13, 17, 23, 0.94));
+  background-attachment: fixed;
+}
+
+/* Military Stencil / Tactical Display Font */
+.font-tactical {
+  font-family: 'Chakra Petch', sans-serif;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Tactical Camo Strip Accent */
+.camo-border-top {
+  border-top: 3px solid var(--tactical-gold);
+  position: relative;
+}
+
+.camo-border-top::after {
+  content: '';
+  position: absolute;
+  top: -3px;
+  right: 0;
+  width: 40px;
+  height: 3px;
+  background: var(--maroon-para);
+}
+
+/* Glassmorphism Tactical Card */
+.glass-card {
+  background: rgba(22, 27, 34, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card:hover {
+  border-color: rgba(229, 169, 59, 0.4);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+/* Glowing Gold Button */
+.btn-tactical {
+  background: linear-gradient(135deg, #e5a93b 0%, #c98e27 100%);
+  color: #0d1117;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  padding: 0.65rem 1.25rem;
+  font-family: 'Chakra Petch', sans-serif;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(229, 169, 59, 0.25);
+}
+
+.btn-tactical:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(229, 169, 59, 0.4);
+  background: linear-gradient(135deg, #f2b74b 0%, #db9d33 100%);
+}
+
+.btn-tactical:active {
+  transform: translateY(0);
+}
+
+.btn-tactical-outline {
+  background: transparent;
+  color: var(--tactical-gold);
+  border: 1px solid var(--tactical-gold);
+  border-radius: 8px;
+  padding: 0.65rem 1.25rem;
+  font-family: 'Chakra Petch', sans-serif;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.btn-tactical-outline:hover {
+  background: rgba(229, 169, 59, 0.12);
+  border-color: #f2b74b;
+}
+
+.btn-olive {
+  background: linear-gradient(135deg, #3d5234 0%, #2b3a25 100%);
+  color: #f0f6fc;
+  border: 1px solid #4b633e;
+  border-radius: 8px;
+  padding: 0.65rem 1.25rem;
+  font-family: 'Chakra Petch', sans-serif;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: all 0.2s ease;
+}
+
+.btn-olive:hover {
+  background: linear-gradient(135deg, #4b633e 0%, #34482c 100%);
+  border-color: #5e7d4e;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0d1117;
+}
+::-webkit-scrollbar-thumb {
+  background: #30363d;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--tactical-gold);
+}
+
+/* Badge styles */
+.badge-gold {
+  background: rgba(229, 169, 59, 0.15);
+  color: var(--tactical-gold);
+  border: 1px solid rgba(229, 169, 59, 0.35);
+  padding: 0.2rem 0.6rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.badge-olive {
+  background: rgba(75, 99, 62, 0.25);
+  color: #8db57a;
+  border: 1px solid rgba(75, 99, 62, 0.45);
+  padding: 0.2rem 0.6rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.badge-red {
+  background: rgba(218, 54, 51, 0.15);
+  color: #f85149;
+  border: 1px solid rgba(218, 54, 51, 0.35);
+  padding: 0.2rem 0.6rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* Flashcard 3D flip */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Radar pulse animation */
+@keyframes radar-pulse {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.3;
+  }
+  100% {
+    transform: scale(0.95);
+    opacity: 0.8;
+  }
+}
+
+.animate-radar {
+  animation: radar-pulse 3s infinite ease-in-out;
+}
+
+/* Stopwatch Big Screen */
+.timer-display {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.03em;
+  text-shadow: 0 0 20px rgba(229, 169, 59, 0.3);
+}
+
+/* Responsive bottom bar for mobile */
+@media (max-width: 768px) {
+  .mobile-bottom-nav {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(13, 17, 23, 0.95);
+    backdrop-filter: blur(12px);
+    border-top: 1px solid var(--card-border);
+    z-index: 50;
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  
+  .desktop-sidebar {
+    display: none !important;
+  }
+
+  .main-content {
+    margin-left: 0 !important;
+    padding-bottom: 5rem !important;
+  }
+}

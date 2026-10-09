@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lakshya Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>🇮🇳 LAKSHYA</h2>
+
+        <ul>
+            <li><a href="/dashboard">🏠 Dashboard</a></li>
+            <li><a href="/study_material">📚 Study Material</a></li>
+            <li><a href="/quiz">📝 Mock Test</a></li>
+            <li><a href="/fitness">🏃 Fitness</a></li>
+            <li><a href="/leaderboard">🏆 Leaderboard</a></li>
+            <li><a href="/profile">👤 Profile</a></li>
+            <li><a href="/login">🚪 Logout</a></li>
+        </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <h1>Welcome, Future Officer! 🇮🇳</h1>
+
+        <p>Your dream of serving the nation starts with discipline.</p>
+
+        <div class="dashboard-cards">
+
+            <div class="dash-card">
+                <h3>📅 Today's Goal</h3>
+                <p>Study 2 Hours</p>
+            </div>
+
+            <div class="dash-card">
+                <h3>🔥 Daily Streak</h3>
+                <p>7 Days</p>
+            </div>
+
+            <div class="dash-card">
+                <h3>📈 Progress</h3>
+                <p>80%</p>
+            </div>
+
+            <div class="dash-card">
+                <h3>🏃 Running</h3>
+                <p>3 km / 5 km</p>
+            </div>
+
+        </div>
+
+        <div class="quick-actions">
+
+            <a href="/quiz" class="btn">📝 Start Quiz</a>
+
+            <a href="/study_material" class="btn">📚 Study Material</a>
+
+            <a href="/fitness" class="btn">🏃 Fitness Tracker</a>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

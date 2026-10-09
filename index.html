@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>DefencePrepHub | All-in-One Defence Aspirant Warfare Station</title>
+  <meta name="description" content="All-in-one preparation portal for NDA, CDS, AFCAT, and INET aspirants. Complete study materials, CBT mock tests, 1.6km running stopwatch & PET tracker, 15 OLQs, and SSB interview psych simulators.">
+  <meta name="theme-color" content="#0d1117">
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            military: {
+              olive: '#2b3a25',
+              dark: '#161b22',
+              gold: '#e5a93b',
+              camo: '#4b633e',
+              maroon: '#6e1c24'
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom Tactical Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-[#0d1117] text-[#f0f6fc] antialiased min-h-screen flex flex-col md:flex-row">
+
+  <!-- Desktop Tactical Sidebar Navigation -->
+  <aside class="desktop-sidebar w-64 bg-[#161b22]/90 border-r border-[#30363d] backdrop-blur-md p-5 flex flex-col justify-between hidden md:flex min-h-screen sticky top-0 z-40">
+    <div>
+      <!-- Brand Logo / Emblem -->
+      <div class="flex items-center gap-3 pb-6 border-b border-[#30363d] mb-6 cursor-pointer" onclick="App.navigate('dashboard')">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-500 to-amber-700 flex items-center justify-center font-bold text-slate-950 text-xl shadow-md border border-amber-400">
+          ⚔️
+        </div>
+        <div>
+          <h2 class="font-tactical font-bold text-white text-base tracking-wider">DEFENCE PREP</h2>
+          <span class="text-[10px] font-mono tracking-widest text-amber-400 block uppercase">CADET PORTAL</span>
+        </div>
+      </div>
+
+      <!-- Navigation Links -->
+      <nav class="space-y-1.5">
+        <button onclick="App.navigate('dashboard')" data-target="dashboard" class="nav-link w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-xs font-mono font-semibold transition-all border border-transparent">
+          <span class="text-base">🎯</span>
+          <span>Command Center</span>
+        </button>
+
+        <button onclick="App.navigate('written')" data-target="written" class="nav-link w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-xs font-mono font-semibold transition-all border border-transparent">
+          <span class="text-base">📚</span>
+          <span>Study War Room</span>
+        </button>
+
+        <button onclick="App.navigate('mock-test')" data-target="mock-test" class="nav-link w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-xs font-mono font-semibold transition-all border border-transparent">
+          <span class="text-base">⏱️</span>
+          <span>CBT Mock Simulator</span>
+        </button>
+
+        <button onclick="App.navigate('flashcards')" data-target="flashcards" class="nav-link w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-xs font-mono font-semibold transition-all border border-transparent">
+          <span class="text-base">⚡</span>
+          <span>Rapid Flashcards</span>
+        </button>
+
+        <button onclick="App.navigate('physical')" data-target="physical" class="nav-link w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-xs font-mono font-semibold transition-all border border-transparent">
+          <span class="text-base">🏃</span>
+          <span>Physical Drill Ground</span>
+        </button>
+
+        <button onclick="App.navigate('ssb')" data-target="ssb" class="nav-link w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-xs font-mono font-semibold transition-all border border-transparent">
+          <span class="text-base">🎖️</span>
+          <span>SSB Board Room</span>
+        </button>
+
+        <button onclick="App.navigate('routine')" data-target="routine" class="nav-link w-full flex items-center gap-3 px-3.5 py-2.5 rounded-lg text-xs font-mono font-semibold transition-all border border-transparent">
+          <span class="text-base">⏰</span>
+          <span>Cadet Daily Regimen</span>
+        </button>
+      </nav>
+    </div>
+
+    <!-- Sidebar Footer / Moto Badge -->
+    <div class="pt-4 border-t border-[#30363d] text-center">
+      <span class="text-[10px] font-mono text-gray-500 block uppercase">Tri-Service Ready</span>
+      <span class="text-[11px] font-bold text-amber-400 font-tactical">Army • Navy • Air Force</span>
+    </div>
+  </aside>
+
+  <!-- Mobile Top Bar -->
+  <header class="md:hidden bg-[#161b22]/95 border-b border-[#30363d] px-4 py-3 flex items-center justify-between sticky top-0 z-40 backdrop-blur-md">
+    <div class="flex items-center gap-2.5" onclick="App.navigate('dashboard')">
+      <div class="w-8 h-8 rounded-lg bg-amber-500 flex items-center justify-center font-bold text-slate-950 text-sm">
+        ⚔️
+      </div>
+      <div>
+        <h2 class="font-tactical font-bold text-white text-sm">DEFENCE PREP HUB</h2>
+        <span class="text-[9px] font-mono text-amber-400 block uppercase">Officer Cadet Station</span>
+      </div>
+    </div>
+    <span class="badge-gold text-[10px]">PWA Ready</span>
+  </header>
+
+  <!-- Main Content Layout -->
+  <main class="main-content flex-1 p-4 md:p-8 max-w-7xl mx-auto w-full">
+    <!-- View 1: Dashboard -->
+    <section id="dashboard-view" class="app-view"></section>
+
+    <!-- View 2: Written Prep -->
+    <section id="written-view" class="app-view hidden"></section>
+
+    <!-- View 3: Mock Test Simulator -->
+    <section id="mock-test-view" class="app-view hidden"></section>
+
+    <!-- View 4: Flashcards -->
+    <section id="flashcards-view" class="app-view hidden"></section>
+
+    <!-- View 5: Physical Tracker & PET -->
+    <section id="physical-view" class="app-view hidden"></section>
+
+    <!-- View 6: SSB Board Room -->
+    <section id="ssb-view" class="app-view hidden"></section>
+
+    <!-- View 7: Cadet Routine & Focus -->
+    <section id="routine-view" class="app-view hidden"></section>
+  </main>
+
+  <!-- Mobile Bottom Tactical Navigation Bar -->
+  <nav class="mobile-bottom-nav md:hidden py-2 px-1 flex justify-around items-center">
+    <button onclick="App.navigate('dashboard')" data-target="dashboard" class="mobile-nav-link flex flex-col items-center py-1 px-2 text-[10px] font-mono text-gray-500">
+      <span class="text-lg">🎯</span>
+      <span>Home</span>
+    </button>
+    <button onclick="App.navigate('written')" data-target="written" class="mobile-nav-link flex flex-col items-center py-1 px-2 text-[10px] font-mono text-gray-500">
+      <span class="text-lg">📚</span>
+      <span>Study</span>
+    </button>
+    <button onclick="App.navigate('mock-test')" data-target="mock-test" class="mobile-nav-link flex flex-col items-center py-1 px-2 text-[10px] font-mono text-gray-500">
+      <span class="text-lg">⏱️</span>
+      <span>Mocks</span>
+    </button>
+    <button onclick="App.navigate('physical')" data-target="physical" class="mobile-nav-link flex flex-col items-center py-1 px-2 text-[10px] font-mono text-gray-500">
+      <span class="text-lg">🏃</span>
+      <span>Drills</span>
+    </button>
+    <button onclick="App.navigate('ssb')" data-target="ssb" class="mobile-nav-link flex flex-col items-center py-1 px-2 text-[10px] font-mono text-gray-500">
+      <span class="text-lg">🎖️</span>
+      <span>SSB</span>
+    </button>
+  </nav>
+
+  <!-- Application Data Scripts -->
+  <script src="js/data/examsData.js"></script>
+  <script src="js/data/questionsData.js"></script>
+  <script src="js/data/flashcardsData.js"></script>
+  <script src="js/data/currentAffairsData.js"></script>
+  <script src="js/data/physicalStandardsData.js"></script>
+  <script src="js/data/ssbData.js"></script>
+
+  <!-- Application Modules -->
+  <script src="js/modules/dashboard.js"></script>
+  <script src="js/modules/writtenPrep.js"></script>
+  <script src="js/modules/mockTest.js"></script>
+  <script src="js/modules/flashcards.js"></script>
+  <script src="js/modules/physicalTracker.js"></script>
+  <script src="js/modules/ssbPrep.js"></script>
+  <script src="js/modules/cadetRoutine.js"></script>
+
+  <!-- Main Controller -->
+  <script src="js/app.js"></script>
+</body>
+</html>

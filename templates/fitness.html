@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lakshya | Fitness</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <h2>🇮🇳 LAKSHYA</h2>
+
+        <ul>
+            <li><a href="/dashboard">🏠 Dashboard</a></li>
+            <li><a href="/study_material">📚 Study Material</a></li>
+            <li><a href="/quiz">📝 Mock Test</a></li>
+            <li><a href="/fitness">🏃 Fitness</a></li>
+            <li><a href="/leaderboard">🏆 Leaderboard</a></li>
+            <li><a href="/profile">👤 Profile</a></li>
+            <li><a href="/">🚪 Logout</a></li>
+        </ul>
+
+    </aside>
+
+
+    <!-- FITNESS CONTENT -->
+    <main class="fitness-content">
+
+        <h1>🏃 Fitness Tracker</h1>
+
+        <p class="fitness-subtitle">
+            Build strength, stamina and discipline for your defence journey.
+        </p>
+
+
+        <!-- FITNESS SUMMARY -->
+        <div class="fitness-summary">
+
+            <div class="fitness-stat">
+                <span>🏃</span>
+                <h3>Running</h3>
+                <p>3 km / 5 km</p>
+            </div>
+
+            <div class="fitness-stat">
+                <span>🔥</span>
+                <h3>Workout Streak</h3>
+                <p>5 Days</p>
+            </div>
+
+            <div class="fitness-stat">
+                <span>⏱️</span>
+                <h3>Best Time</h3>
+                <p>28 min</p>
+            </div>
+
+            <div class="fitness-stat">
+                <span>🎯</span>
+                <h3>Weekly Goal</h3>
+                <p>75%</p>
+            </div>
+
+        </div>
+
+
+        <!-- RUNNING -->
+        <div class="fitness-section">
+
+            <h2>🏃 Running Progress</h2>
+
+            <p>Today's Target: <strong>5 km</strong></p>
+
+            <div class="progress-bar">
+                <div class="progress-fill running-progress">
+                    60%
+                </div>
+            </div>
+
+            <p class="progress-text">
+                3 km completed out of 5 km
+            </p>
+
+            <button class="fitness-button">
+                ✅ Mark Run Complete
+            </button>
+
+        </div>
+
+
+        <!-- WORKOUT -->
+        <div class="fitness-section">
+
+            <h2>💪 Today's Workout</h2>
+
+            <div class="workout-list">
+
+                <div class="workout-item">
+                    <span>🏋️ Push-ups</span>
+                    <strong>20 Reps</strong>
+                </div>
+
+                <div class="workout-item">
+                    <span>🦵 Squats</span>
+                    <strong>30 Reps</strong>
+                </div>
+
+                <div class="workout-item">
+                    <span>🔥 Sit-ups</span>
+                    <strong>20 Reps</strong>
+                </div>
+
+                <div class="workout-item">
+                    <span>🏃 Running</span>
+                    <strong>5 km</strong>
+                </div>
+
+            </div>
+
+            <button class="fitness-button">
+                ✅ Complete Workout
+            </button>
+
+        </div>
+
+
+        <!-- NDA GOALS -->
+        <div class="fitness-section">
+
+            <h2>🎯 Defence Fitness Goals</h2>
+
+            <div class="goal-grid">
+
+                <div class="goal-card">
+                    <h3>🏃 5 KM Run</h3>
+                    <p>Build endurance and running stamina.</p>
+                </div>
+
+                <div class="goal-card">
+                    <h3>💪 Strength</h3>
+                    <p>Improve push-ups, squats and core strength.</p>
+                </div>
+
+                <div class="goal-card">
+                    <h3>🧘 Flexibility</h3>
+                    <p>Maintain mobility and prevent injuries.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- MOTIVATION -->
+        <div class="fitness-motivation">
+
+            <h2>🇮🇳 Discipline Creates Excellence</h2>
+
+            <p>
+                Train today so that you are stronger tomorrow.
+                Stay consistent. Stay focused. Keep moving towards Lakshya.
+            </p>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Current Affairs | Lakshya</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<nav>
+    <h2>🇮🇳 LAKSHYA</h2>
+
+    <div>
+        <a href="/dashboard">Dashboard</a>
+        <a href="/study_material">Study Material</a>
+        <a href="/quiz">Quiz</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>📰 Current Affairs</h1>
+    <p>Stay updated with important national, international and defence news.</p>
+</section>
+
+<section class="cards">
+
+    <div class="card">
+        <h2>🛡 Defence News</h2>
+        <ul>
+            <li>Military Exercises</li>
+            <li>New Defence Technologies</li>
+            <li>Indian Armed Forces Updates</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>🇮🇳 National News</h2>
+        <ul>
+            <li>Government Schemes</li>
+            <li>Important Appointments</li>
+            <li>Economy Updates</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>🌍 International News</h2>
+        <ul>
+            <li>Global Events</li>
+            <li>International Organisations</li>
+            <li>Major Summits</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>🏅 Sports & Awards</h2>
+        <ul>
+            <li>Sports Highlights</li>
+            <li>National Awards</li>
+            <li>International Awards</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>🎯 Practice</h2>
+        <p>Test your Current Affairs knowledge.</p>
+
+        <a href="/quiz" class="btn">Start Current Affairs Quiz</a>
+    </div>
+
+</section>
+
+<footer style="text-align:center;padding:20px;">
+    <p>📅 Read current affairs daily to stay exam-ready.</p>
+</footer>
+
+</body>
+</html>

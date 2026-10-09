@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lakshya | Leaderboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <h2>🇮🇳 LAKSHYA</h2>
+
+        <ul>
+            <li><a href="/dashboard">🏠 Dashboard</a></li>
+            <li><a href="/study_material">📚 Study Material</a></li>
+            <li><a href="/quiz">📝 Mock Test</a></li>
+            <li><a href="/fitness">🏃 Fitness</a></li>
+            <li><a href="/leaderboard">🏆 Leaderboard</a></li>
+            <li><a href="/profile">👤 Profile</a></li>
+            <li><a href="/">🚪 Logout</a></li>
+        </ul>
+
+    </aside>
+
+
+    <!-- LEADERBOARD CONTENT -->
+    <main class="leaderboard-content">
+
+        <h1>🏆 Leaderboard</h1>
+
+        <p class="leaderboard-subtitle">
+            Compete with fellow aspirants. Stay disciplined. Keep improving.
+        </p>
+
+
+        <!-- TOP THREE -->
+        <div class="top-ranks">
+
+            <div class="rank-card second">
+                <div class="rank-medal">🥈</div>
+                <h2>Aditya</h2>
+                <p>1,820 Points</p>
+            </div>
+
+            <div class="rank-card first">
+                <div class="rank-medal">🥇</div>
+                <h2>Rahul</h2>
+                <p>2,150 Points</p>
+            </div>
+
+            <div class="rank-card third">
+                <div class="rank-medal">🥉</div>
+                <h2>Priya</h2>
+                <p>1,670 Points</p>
+            </div>
+
+        </div>
+
+
+        <!-- TABLE -->
+        <div class="leaderboard-table">
+
+            <div class="table-header">
+                <span>Rank</span>
+                <span>Aspirant</span>
+                <span>Study</span>
+                <span>Fitness</span>
+                <span>Streak</span>
+                <span>Points</span>
+            </div>
+
+
+            <div class="table-row current-user">
+                <span>4</span>
+                <span>👤 You</span>
+                <span>80%</span>
+                <span>75%</span>
+                <span>🔥 7 Days</span>
+                <span>1,520</span>
+            </div>
+
+
+            <div class="table-row">
+                <span>5</span>
+                <span>🧑 Arjun</span>
+                <span>76%</span>
+                <span>80%</span>
+                <span>🔥 6 Days</span>
+                <span>1,480</span>
+            </div>
+
+
+            <div class="table-row">
+                <span>6</span>
+                <span>👩 Sneha</span>
+                <span>72%</span>
+                <span>78%</span>
+                <span>🔥 5 Days</span>
+                <span>1,420</span>
+            </div>
+
+
+            <div class="table-row">
+                <span>7</span>
+                <span>🧑 Rohan</span>
+                <span>69%</span>
+                <span>74%</span>
+                <span>🔥 4 Days</span>
+                <span>1,350</span>
+            </div>
+
+        </div>
+
+
+        <!-- MOTIVATION -->
+        <div class="leaderboard-motivation">
+
+            <h2>🎯 Keep Going!</h2>
+
+            <p>
+                Every question solved, every kilometre run and every day
+                of discipline takes you closer to your goal.
+            </p>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

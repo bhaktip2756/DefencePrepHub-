@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lakshya | Profile</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <h2>🇮🇳 LAKSHYA</h2>
+
+        <ul>
+            <li><a href="/dashboard">🏠 Dashboard</a></li>
+            <li><a href="/study_material">📚 Study Material</a></li>
+            <li><a href="/quiz">📝 Mock Test</a></li>
+            <li><a href="/fitness">🏃 Fitness</a></li>
+            <li><a href="/leaderboard">🏆 Leaderboard</a></li>
+            <li><a href="/profile">👤 Profile</a></li>
+            <li><a href="/">🚪 Logout</a></li>
+        </ul>
+
+    </aside>
+
+
+    <!-- PROFILE CONTENT -->
+    <main class="profile-content">
+
+        <h1>👤 My Profile</h1>
+
+        <p class="profile-subtitle">
+            Track your preparation, discipline and progress.
+        </p>
+
+
+        <!-- PROFILE CARD -->
+        <div class="profile-card">
+
+            <div class="profile-avatar">
+                👤
+            </div>
+
+            <h2>Future Officer</h2>
+
+            <p>Defence Aspirant</p>
+
+            <button class="edit-profile">
+                ✏️ Edit Profile
+            </button>
+
+        </div>
+
+
+        <!-- INFORMATION -->
+        <div class="profile-grid">
+
+            <div class="profile-info">
+                <h3>📋 Personal Information</h3>
+
+                <p><strong>Name:</strong> Future Officer</p>
+                <p><strong>Email:</strong> aspirant@example.com</p>
+                <p><strong>Goal:</strong> NDA</p>
+            </div>
+
+
+            <div class="profile-info">
+                <h3>📊 Preparation Progress</h3>
+
+                <p><strong>Study Progress:</strong> 80%</p>
+                <p><strong>Current Streak:</strong> 🔥 7 Days</p>
+                <p><strong>Mock Tests:</strong> 12 Completed</p>
+            </div>
+
+
+            <div class="profile-info">
+                <h3>🏃 Fitness</h3>
+
+                <p><strong>Running:</strong> 3 km / 5 km</p>
+                <p><strong>Workout Streak:</strong> 5 Days</p>
+                <p><strong>Fitness Goal:</strong> NDA Physical</p>
+            </div>
+
+
+            <div class="profile-info">
+                <h3>🏆 Achievements</h3>
+
+                <p>🔥 7 Day Streak</p>
+                <p>📚 Study Warrior</p>
+                <p>🏃 Fitness Starter</p>
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

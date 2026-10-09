@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lakshya | Study Material</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="study-container">
+
+    <h1>📚 Lakshya Study Material</h1>
+
+    <p class="study-subtitle">
+        Prepare smarter. Stay disciplined. Achieve your goal.
+    </p>
+
+    <!-- EXAM SELECTION -->
+    <div class="exam-section">
+
+        <h2>🎯 Select Your Examination</h2>
+
+        <div class="exam-cards">
+
+            <div class="exam-card">
+                <h3>🇮🇳 NDA</h3>
+                <p>National Defence Academy</p>
+                <button onclick="showNDA()">Explore NDA</button>
+            </div>
+
+            <div class="exam-card">
+                <h3>🎖️ CDS</h3>
+                <p>Combined Defence Services</p>
+                <button>Coming Soon</button>
+            </div>
+
+            <div class="exam-card">
+                <h3>✈️ AFCAT</h3>
+                <p>Air Force Common Admission Test</p>
+                <button>Coming Soon</button>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- NDA SECTION -->
+
+    <div id="nda-section" class="subject-section">
+
+        <h2>🇮🇳 NDA Study Material</h2>
+
+        <p>
+            Select a subject to begin your preparation.
+        </p>
+
+        <div class="subject-grid">
+
+            <div class="subject-card">
+                <h3>📐 Mathematics</h3>
+                <p>Build your mathematical foundation.</p>
+                <button onclick="showMaths()">Open Mathematics</button>
+            </div>
+
+            <div class="subject-card">
+                <h3>📖 English</h3>
+                <p>Grammar, vocabulary and comprehension.</p>
+                <button>Coming Soon</button>
+            </div>
+
+            <div class="subject-card">
+                <h3>🌍 General Knowledge</h3>
+                <p>History, geography, polity and more.</p>
+                <button>Coming Soon</button>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- MATHEMATICS TOPICS -->
+
+    <div id="maths-section" class="topic-section">
+
+        <h2>📐 NDA Mathematics</h2>
+
+        <p>
+            Select a topic to start learning.
+        </p>
+
+        <div class="topic-grid">
+
+            <div class="topic-card">
+                <h3>🔢 Number System</h3>
+                <p>Natural numbers, integers, rational numbers and more.</p>
+                <button>Open Topic</button>
+            </div>
+
+            <div class="topic-card">
+                <h3>📊 Percentage</h3>
+                <p>Percentage concepts and problem solving.</p>
+                <button>Open Topic</button>
+            </div>
+
+            <div class="topic-card">
+                <h3>💰 Profit & Loss</h3>
+                <p>Profit, loss, discount and related questions.</p>
+                <button>Open Topic</button>
+            </div>
+
+            <div class="topic-card">
+                <h3>⚖️ Ratio & Proportion</h3>
+                <p>Ratios, proportions and applications.</p>
+                <button>Open Topic</button>
+            </div>
+
+            <div class="topic-card">
+                <h3>📈 Algebra</h3>
+                <p>Equations, identities and algebraic expressions.</p>
+                <button>Open Topic</button>
+            </div>
+
+            <div class="topic-card">
+                <h3>📐 Geometry</h3>
+                <p>Lines, angles, triangles and circles.</p>
+                <button>Open Topic</button>
+            </div>
+
+            <div class="topic-card">
+                <h3>📏 Mensuration</h3>
+                <p>Areas, volumes and surface areas.</p>
+                <button>Open Topic</button>
+            </div>
+
+            <div class="topic-card">
+                <h3>📐 Trigonometry</h3>
+                <p>Trigonometric ratios, identities and applications.</p>
+                <button>Open Topic</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script>
+
+function showNDA() {
+    document.getElementById("nda-section").style.display = "block";
+
+    document.getElementById("nda-section").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+function showMaths() {
+    document.getElementById("maths-section").style.display = "block";
+
+    document.getElementById("maths-section").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+</script>
+
+</body>
+</html>
